@@ -15,7 +15,6 @@ Colección de plantillas de páginas web hechas con **HTML semántico** y **Tail
 
 | Plantilla | Descripción | Carpeta |
 |-----------|-------------|---------|
-| README | README completo para GitHub con todas las secciones comunes y una chuleta de Markdown. Copia lo que necesites. | [`plantilla-readme/`](plantilla-readme/) |
 | README básico | README sencillo para un proyecto de principiante hecho solo con HTML y Tailwind. | [`plantilla-readme-basico/`](plantilla-readme-basico/) |
 
 ## Uso
@@ -52,10 +51,8 @@ p-web/
 ├── cafe-la-esquina/
 │   ├── index.html
 │   └── preview.jpg
-├── plantilla-readme/
-│   └── README.md         # plantilla de README completa (no es una página web)
 └── plantilla-readme-basico/
-    └── README.md         # plantilla de README básica
+    └── README.md         # plantilla de README básica (no es una página web)
 ```
 
 ## Agregar una plantilla nueva
