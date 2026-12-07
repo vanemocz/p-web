@@ -2,11 +2,13 @@
 
 Colección de plantillas de páginas web hechas con **HTML semántico** y **Tailwind CSS v4**.
 
+**Ver en vivo:** https://vanemocz.github.io/p-web/
+
 ## Plantillas
 
-| Plantilla | Descripción | Carpeta |
-|-----------|-------------|---------|
-| Kora Estudio | Landing para un estudio de arquitectura interior y reforma integral | [`kora-estudio/`](kora-estudio/) |
+| Plantilla | Descripción | Demo | Carpeta |
+|-----------|-------------|------|---------|
+| Kora Estudio | Landing para un estudio de arquitectura interior y reforma integral | [Ver](https://vanemocz.github.io/p-web/kora-estudio/) | [`kora-estudio/`](kora-estudio/) |
 
 ## Uso
 
@@ -40,5 +42,6 @@ p-web/
    (empieza el CSS con `@import "tailwindcss" source(none);` y `@source "../index.html";`).
 2. Agrega en `package.json` los scripts `build:nombre` y `dev:nombre`, y suma `build:nombre` a `build`.
 3. Agrega la tarjeta en el `index.html` del catálogo y una fila en la tabla de este README.
+4. Corre `npm run build` antes de hacer push: GitHub Pages publica el CSS compilado de la rama `main`.
 
 Las fotos de las plantillas vienen de [Unsplash](https://unsplash.com).
