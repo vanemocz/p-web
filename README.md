@@ -11,6 +11,12 @@ Colección de plantillas de páginas web hechas con **HTML semántico** y **Tail
 | Kora Estudio | Landing para un estudio de arquitectura interior y reforma integral | [Ver](https://vanemocz.github.io/p-web/kora-estudio/) | [`kora-estudio/`](kora-estudio/) |
 | Café La Esquina | Página sencilla para una cafetería de barrio con menú y horario | [Ver](https://vanemocz.github.io/p-web/cafe-la-esquina/) | [`cafe-la-esquina/`](cafe-la-esquina/) |
 
+### Otras plantillas
+
+| Plantilla | Descripción | Carpeta |
+|-----------|-------------|---------|
+| README | README completo para GitHub con todas las secciones comunes y una chuleta de Markdown. Copia lo que necesites. | [`plantilla-readme/`](plantilla-readme/) |
+
 ## Uso
 
 ```bash
@@ -36,7 +42,9 @@ p-web/
 │   ├── css/styles.css    # CSS compilado
 │   ├── preview.jpg       # miniatura para el catálogo
 │   └── referencia.png    # mockup original de referencia
-└── cafe-la-esquina/      # misma estructura (sin referencia.png)
+├── cafe-la-esquina/      # misma estructura (sin referencia.png)
+└── plantilla-readme/
+    └── README.md         # plantilla de README (no es una página web)
 ```
 
 ## Agregar una plantilla nueva
