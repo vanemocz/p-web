@@ -9,6 +9,7 @@ Colección de plantillas de páginas web hechas con **HTML semántico** y **Tail
 | Plantilla | Descripción | Demo | Carpeta |
 |-----------|-------------|------|---------|
 | Kora Estudio | Landing para un estudio de arquitectura interior y reforma integral | [Ver](https://vanemocz.github.io/p-web/kora-estudio/) | [`kora-estudio/`](kora-estudio/) |
+| Café La Esquina | Página sencilla para una cafetería de barrio con menú y horario | [Ver](https://vanemocz.github.io/p-web/cafe-la-esquina/) | [`cafe-la-esquina/`](cafe-la-esquina/) |
 
 ## Uso
 
@@ -16,6 +17,7 @@ Colección de plantillas de páginas web hechas con **HTML semántico** y **Tail
 npm install
 npm run build        # compila el CSS de todas las plantillas y del catálogo
 npm run dev:kora     # recompila Kora Estudio al guardar cambios
+npm run dev:cafe     # recompila Café La Esquina al guardar cambios
 ```
 
 Luego abre `index.html` (catálogo) o `kora-estudio/index.html` en el navegador. El CSS compilado
@@ -28,12 +30,13 @@ p-web/
 ├── index.html            # catálogo de plantillas
 ├── src/catalogo.css      # estilos del catálogo (fuente)
 ├── css/catalogo.css      # estilos del catálogo (compilado)
-└── kora-estudio/
-    ├── index.html        # la plantilla
-    ├── src/input.css     # tema de Tailwind (colores, fuentes)
-    ├── css/styles.css    # CSS compilado
-    ├── preview.jpg       # miniatura para el catálogo
-    └── referencia.png    # mockup original de referencia
+├── kora-estudio/
+│   ├── index.html        # la plantilla
+│   ├── src/input.css     # tema de Tailwind (colores, fuentes)
+│   ├── css/styles.css    # CSS compilado
+│   ├── preview.jpg       # miniatura para el catálogo
+│   └── referencia.png    # mockup original de referencia
+└── cafe-la-esquina/      # misma estructura (sin referencia.png)
 ```
 
 ## Agregar una plantilla nueva
