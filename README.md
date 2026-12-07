@@ -1,0 +1,44 @@
+# p-web
+
+Colección de plantillas de páginas web hechas con **HTML semántico** y **Tailwind CSS v4**.
+
+## Plantillas
+
+| Plantilla | Descripción | Carpeta |
+|-----------|-------------|---------|
+| Kora Estudio | Landing para un estudio de arquitectura interior y reforma integral | [`kora-estudio/`](kora-estudio/) |
+
+## Uso
+
+```bash
+npm install
+npm run build        # compila el CSS de todas las plantillas y del catálogo
+npm run dev:kora     # recompila Kora Estudio al guardar cambios
+```
+
+Luego abre `index.html` (catálogo) o `kora-estudio/index.html` en el navegador. El CSS compilado
+se incluye en el repositorio, así que las páginas también funcionan sin compilar.
+
+## Estructura
+
+```
+p-web/
+├── index.html            # catálogo de plantillas
+├── src/catalogo.css      # estilos del catálogo (fuente)
+├── css/catalogo.css      # estilos del catálogo (compilado)
+└── kora-estudio/
+    ├── index.html        # la plantilla
+    ├── src/input.css     # tema de Tailwind (colores, fuentes)
+    ├── css/styles.css    # CSS compilado
+    ├── preview.jpg       # miniatura para el catálogo
+    └── referencia.png    # mockup original de referencia
+```
+
+## Agregar una plantilla nueva
+
+1. Crea una carpeta `nombre-plantilla/` con `index.html` y `src/input.css`
+   (empieza el CSS con `@import "tailwindcss" source(none);` y `@source "../index.html";`).
+2. Agrega en `package.json` los scripts `build:nombre` y `dev:nombre`, y suma `build:nombre` a `build`.
+3. Agrega la tarjeta en el `index.html` del catálogo y una fila en la tabla de este README.
+
+Las fotos de las plantillas vienen de [Unsplash](https://unsplash.com).

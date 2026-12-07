@@ -1,0 +1,16 @@
+{
+  "name": "p-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Colección de plantillas de páginas web en HTML semántico y Tailwind CSS.",
+  "scripts": {
+    "build": "npm run build:catalogo && npm run build:kora",
+    "build:catalogo": "tailwindcss -i ./src/catalogo.css -o ./css/catalogo.css --minify",
+    "build:kora": "tailwindcss -i ./kora-estudio/src/input.css -o ./kora-estudio/css/styles.css --minify",
+    "dev:kora": "tailwindcss -i ./kora-estudio/src/input.css -o ./kora-estudio/css/styles.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

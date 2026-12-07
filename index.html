@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>p-web · Plantillas de páginas web</title>
+  <meta name="description" content="Colección de plantillas de páginas web en HTML semántico y Tailwind CSS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/catalogo.css">
+</head>
+<body class="min-h-screen bg-stone-100 font-sans text-stone-800 antialiased">
+  <header class="mx-auto max-w-6xl px-6 pt-16 pb-10">
+    <p class="text-xs font-semibold tracking-widest text-stone-500 uppercase">p-web</p>
+    <h1 class="mt-2 font-serif text-4xl font-bold md:text-5xl">Plantillas de páginas web</h1>
+    <p class="mt-3 max-w-xl text-stone-600">Una colección de plantillas construidas con HTML semántico y Tailwind CSS, listas para adaptar.</p>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6 pb-16">
+    <h2 class="sr-only">Plantillas disponibles</h2>
+    <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <li>
+        <article class="group h-full overflow-hidden rounded-xl bg-white shadow-sm ring-1 ring-stone-200 transition hover:shadow-md">
+          <a href="kora-estudio/index.html" class="block">
+            <img src="kora-estudio/preview.jpg" alt="Vista previa de la plantilla Kora Estudio" class="aspect-3/2 w-full object-cover object-top transition group-hover:scale-[1.02]">
+            <div class="p-5">
+              <h3 class="font-serif text-xl font-bold">Kora Estudio</h3>
+              <p class="mt-1 text-sm text-stone-600">Landing para un estudio de arquitectura interior y reforma integral.</p>
+              <ul class="mt-4 flex flex-wrap gap-2 text-xs text-stone-600" aria-label="Etiquetas">
+                <li class="rounded-full bg-stone-100 px-2.5 py-1">Arquitectura</li>
+                <li class="rounded-full bg-stone-100 px-2.5 py-1">Landing</li>
+                <li class="rounded-full bg-stone-100 px-2.5 py-1">Responsive</li>
+              </ul>
+            </div>
+          </a>
+        </article>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
