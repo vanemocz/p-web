@@ -34,11 +34,7 @@ Página web de una cafetería de barrio donde se puede ver el menú, el horario 
 
 ## Cómo ver el proyecto
 
-<!-- Deja solo la opción que usa tu proyecto y borra la otra. -->
-
-### Opción 1: Tailwind por CDN
-
-Si tu proyecto carga Tailwind con un `<script>` en el `index.html`, no hay que instalar nada:
+No necesitas instalar nada: Tailwind se carga desde su CDN con una etiqueta `<script>` en el `index.html`.
 
 1. Descarga o clona el repositorio:
 
@@ -51,40 +47,11 @@ Si tu proyecto carga Tailwind con un `<script>` en el `index.html`, no hay que i
 > [!TIP]
 > En VS Code puedes usar la extensión **Live Server** para que la página se recargue sola cada vez que guardas.
 
-### Opción 2: Tailwind CLI con npm
-
-Si tu proyecto compila Tailwind con npm, necesitas tener [Node.js](https://nodejs.org) instalado:
-
-1. Clona el repositorio y entra a la carpeta:
-
-   ```bash
-   git clone https://github.com/TU-USUARIO/NOMBRE-PROYECTO.git
-   cd NOMBRE-PROYECTO
-   ```
-
-2. Instala las dependencias:
-
-   ```bash
-   npm install
-   ```
-
-3. Compila los estilos (se queda revisando los cambios mientras trabajas):
-
-   ```bash
-   npm run dev
-   ```
-
-4. Abre el archivo `index.html` en tu navegador.
-
 ## Estructura del proyecto
 
 ```
 NOMBRE-PROYECTO/
-├── index.html        # Página principal
-├── src/
-│   └── input.css     # Archivo de entrada de Tailwind
-├── css/
-│   └── styles.css    # CSS generado por Tailwind
+├── index.html        # Página principal (incluye Tailwind por CDN)
 ├── img/              # Imágenes del proyecto
 └── README.md
 ```

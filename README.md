@@ -20,30 +20,38 @@ Colección de plantillas de páginas web hechas con **HTML semántico** y **Tail
 
 ## Uso
 
-```bash
-npm install
-npm run build        # compila el CSS de todas las plantillas y del catálogo
-npm run dev:kora     # recompila Kora Estudio al guardar cambios
-npm run dev:cafe     # recompila Café La Esquina al guardar cambios
+No hay que instalar nada. Tailwind se carga desde su CDN con una etiqueta `<script>`, así que basta con
+abrir `index.html` (el catálogo) o el `index.html` de cualquier plantilla en el navegador.
+
+> [!TIP]
+> En VS Code, la extensión **Live Server** recarga la página cada vez que guardas.
+
+Cada página configura su tema (colores, fuentes) en un bloque dentro del `<head>`:
+
+```html
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<style type="text/tailwindcss">
+  @theme {
+    --color-terracota-600: #b4532f;
+    --font-serif: "Fraunces", ui-serif, Georgia, serif;
+  }
+</style>
 ```
 
-Luego abre `index.html` (catálogo) o `kora-estudio/index.html` en el navegador. El CSS compilado
-se incluye en el repositorio, así que las páginas también funcionan sin compilar.
+Con eso ya puedes usar clases como `bg-terracota-600` o `font-serif`.
 
 ## Estructura
 
 ```
 p-web/
 ├── index.html            # catálogo de plantillas
-├── src/catalogo.css      # estilos del catálogo (fuente)
-├── css/catalogo.css      # estilos del catálogo (compilado)
 ├── kora-estudio/
-│   ├── index.html        # la plantilla
-│   ├── src/input.css     # tema de Tailwind (colores, fuentes)
-│   ├── css/styles.css    # CSS compilado
+│   ├── index.html        # la plantilla (con su tema de Tailwind en el <head>)
 │   ├── preview.jpg       # miniatura para el catálogo
 │   └── referencia.png    # mockup original de referencia
-├── cafe-la-esquina/      # misma estructura (sin referencia.png)
+├── cafe-la-esquina/
+│   ├── index.html
+│   └── preview.jpg
 ├── plantilla-readme/
 │   └── README.md         # plantilla de README completa (no es una página web)
 └── plantilla-readme-basico/
@@ -52,10 +60,14 @@ p-web/
 
 ## Agregar una plantilla nueva
 
-1. Crea una carpeta `nombre-plantilla/` con `index.html` y `src/input.css`
-   (empieza el CSS con `@import "tailwindcss" source(none);` y `@source "../index.html";`).
-2. Agrega en `package.json` los scripts `build:nombre` y `dev:nombre`, y suma `build:nombre` a `build`.
-3. Agrega la tarjeta en el `index.html` del catálogo y una fila en la tabla de este README.
-4. Corre `npm run build` antes de hacer push: GitHub Pages publica el CSS compilado de la rama `main`.
+1. Crea una carpeta `nombre-plantilla/` con su `index.html`.
+2. En el `<head>`, agrega el `<script>` del CDN de Tailwind y, si quieres colores o fuentes propios,
+   un bloque `<style type="text/tailwindcss">` con `@theme`.
+3. Agrega una miniatura `preview.jpg`, la tarjeta en el `index.html` del catálogo y una fila en la tabla de este README.
+4. Haz push a `main`: GitHub Pages publica los cambios en uno o dos minutos.
+
+> [!NOTE]
+> El CDN de Tailwind es ideal para aprender y hacer prototipos. Para un sitio en producción, Tailwind
+> recomienda compilar el CSS con su CLI, porque así la página carga más rápido.
 
 Las fotos de las plantillas vienen de [Unsplash](https://unsplash.com).
